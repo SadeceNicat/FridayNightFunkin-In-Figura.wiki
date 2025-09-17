@@ -14,6 +14,8 @@ yes FNF-IF supports the following chart types
 1. PSYCH ENGINE 0.7.3 or lower
 1. HYBRID ENGINE 1.0.0 (NOT RELEASED YET)
 
+[ADDING CUSTOM SONGS](https://github.com/SadeceNicat/FridayNightFunkin-In-Figura/wiki/ADDING-CUSTOM-SONGS)
+
 ## Can I use this in multiplayer?
 
 Technically yes but most likely not. Figura cannot display models larger than 100 KB in multiplayer. If you compress the sound files somehow it might work or if Figura allows loading models larger than 100 KB in the future then it might work but no for now.
